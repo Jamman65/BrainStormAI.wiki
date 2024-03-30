@@ -1,1 +1,1 @@
-Welcome to the Generative-AI-Application wiki!
+# Generative-AI-Application 
